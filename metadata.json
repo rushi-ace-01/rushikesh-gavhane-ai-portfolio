@@ -1,0 +1,7 @@
+{
+  "name": "Rushikesh Gavhane - AI Portfolio",
+  "description": "A futuristic, high-converting portfolio website for Rushikesh Gavhane, an AI-focused Data Scientist.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

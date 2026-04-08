@@ -1,0 +1,140 @@
+{
+  "basics": {
+    "name": "Rushikesh Gavhane",
+    "title": "AI-focused Data Scientist",
+    "summary": "AI-focused Data Science MSc student at Queen Mary University of London with experience building AI-powered systems using Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and agent-based workflows. Skilled in developing prototypes, integrating APIs, and building end-to-end AI applications from data ingestion to deployment. Interested in building AI-native products, automation systems.",
+    "location": "London, UK",
+    "email": "rushikeshgavhane820@gmail.com",
+    "phone": "+44 7887844058",
+    "links": [
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/rushikesh-gavhane-281436251/"
+      },
+      {
+        "name": "GitHub",
+        "url": "https://github.com/rushi-ace-01"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Queen Mary University of London",
+      "degree": "Msc in Data Analytics",
+      "dates": "2025-2026"
+    },
+    {
+      "institution": "International Institute of Information Technology",
+      "degree": "Bachelor of Technology in Computer Science and Engineering",
+      "dates": "2021-2025",
+      "details": "7.8 CGPA /10"
+    }
+  ],
+  "skills": {
+    "Programming": [
+      "Python",
+      "SQL"
+    ],
+    "AI / LLMs": [
+      "GPT",
+      "Mistral",
+      "Llama",
+      "Retrieval Augmented Generation (RAG)",
+      "Prompt Engineering"
+    ],
+    "Vector Databases": [
+      "FAISS",
+      "Vector Search"
+    ],
+    "Backend & APIs": [
+      "FastAPI",
+      "REST APIs",
+      "Async Python"
+    ],
+    "Web Scraping": [
+      "Python",
+      "BeautifulSoup",
+      "Selenium",
+      "Requests",
+      "HTML parsing",
+      "API extraction",
+      "pagination & dynamic content scraping"
+    ],
+    "DevOps / Deployment": [
+      "Docker",
+      "Git",
+      "CI/CD pipelines",
+      "Azure",
+      "Vercel",
+      "Render"
+    ],
+    "ML Frameworks": [
+      "Scikit-learn",
+      "Pandas",
+      "NumPy"
+    ],
+    "AI Tools": [
+      "Codex",
+      "Claude Code",
+      "GoogleAI Studios",
+      "ChatGPT 5.4",
+      "Gemini"
+    ]
+  },
+  "projects": [
+    {
+      "title": "EpydemixRAG Chatbot – Enterprise Data Architecture & Governance",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "FAISS",
+        "LLMs",
+        "cloud deployment"
+      ],
+      "bullets": [
+        "Built an LLM-powered Retrieval Augmented Generation (RAG) assistant to support epidemiological modelling workflows using 150+ documentation pages and tutorials from Epydemix repositories.",
+        "Implemented a vectorless retrieval architecture (PageIndex) indexing 200+ structured documentation sections, eliminating embedding computation and reducing retrieval latency.",
+        "Designed a hierarchical document retrieval pipeline combining rule-based indexing and LLM reasoning to answer code + conceptual questions about epidemiological models (SIR, SEIR).",
+        "Introduced intent detection and fallback logic, reducing hallucinated responses during conceptual queries by prioritizing documented sources."
+      ]
+    },
+    {
+      "title": "AI-Assisted Portfolio Website Development (Client Project)",
+      "stack": [
+        "Google AI Studio",
+        "AI coding tools",
+        "Frontend frameworks",
+        "Vercel deployment"
+      ],
+      "bullets": [
+        "Built a client portfolio website using Google AI Studio and AI-assisted coding tools to rapidly generate and refine UI components.",
+        "Translated client requirements into a fully functional responsive website with modern layout and navigation.",
+        "Deployed and hosted the production site on Vercel with automatic builds and global delivery.",
+        "Demonstrated practical use of AI development tools to accelerate web development and deployment workflows."
+      ]
+    },
+    {
+      "title": "PageIndex Vectorless Retrieval System",
+      "stack": [
+        "Python",
+        "Document Indexing",
+        "LLM Retrieval"
+      ],
+      "bullets": [
+        "Designed a hierarchical indexing system across 100+ documentation nodes, enabling contextual search without embedding-based vector databases.",
+        "Created tree-based navigation structures allowing LLMs to retrieve relevant documentation sections directly, improving interpretability of retrieved information.",
+        "Reduced hallucination in technical question answering by grounding responses in explicit documentation sections, improving response reliability for engineering queries."
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "title": "Best Pitch – QHack Hackathon, Queen Mary University",
+      "content": "Developed an AI platform to support ADHD students by combining AI-driven task assistance & learning tools."
+    },
+    {
+      "title": "Client based project",
+      "content": "Working on a client-based AI project with the Cybersecurity team at Queen Mary University, building structured knowledge retrieval systems for technical documentation."
+    }
+  ]
+}
